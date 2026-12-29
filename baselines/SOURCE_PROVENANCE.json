@@ -1,0 +1,27 @@
+{
+  "fast_ssl_model.py": {
+    "source_sha256": "06be6cbdb1a7494487e74478f60228a4a8b3bc3997fbe7f2b3a915a17278d5f4",
+    "usage": "Fast SSL random trace-loss comparisons"
+  },
+  "fast_ssl_method.py": {
+    "source_sha256": "0f4120b3abbf655c44f0127c72d431a9daba4c21ef9984e31f1d4477073f6ee0",
+    "usage": "Fast SSL random trace-loss comparisons"
+  },
+  "plateau.py": {
+    "source_sha256": "df3f7a094d9472aff92a78aed24a306d7e69ba0a6362ce40e272886bbc31c7cc",
+    "usage": "Fast SSL random trace-loss comparisons"
+  },
+  "msj_wavenet.py": {
+    "source_sha256": "d2ebd62103e3dc16b7b0e24dc90f5318bef16b4715b8e65c44d1258a429be45d",
+    "usage": "MSJ-WaveNet random trace-loss comparisons"
+  },
+  "chai_3d_cnn.py": {
+    "source_sha256": "ff16ef4c8ed240c514b3fc23049ea1c280798ec1f97858e8a8f47a19913869d3",
+    "usage": "3-D CNN benchmark and Stratton transfer"
+  },
+  "third_party/pocs_net/models.py": {
+    "source_sha256": "ba9c0b941b2d10d7fe380e7a0986cb92890b6da6150d9ffbb9a3c17a51e0de96",
+    "usage": "POCS-Net benchmark and Stratton transfer",
+    "upstream_license": "GPL-2.0"
+  }
+}

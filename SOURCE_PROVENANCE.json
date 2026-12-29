@@ -1,0 +1,123 @@
+{
+  "foundation.py": [
+    {
+      "source_file": "v8_strong3d_foundation.py",
+      "source_sha256": "d4dff22e471c8473b3bfa8a014faf135557ac854ad52e99c3a63feb12e585043",
+      "symbols": [
+        "_groups",
+        "ResidualBlock3D",
+        "FactorizedLargeKernel3D",
+        "AxialAttention3D"
+      ]
+    },
+    {
+      "source_file": "v8_ablation_foundation.py",
+      "source_sha256": "96fc5731ac7eb0a01fb39407092a5f8f2cf5464b75be54d59562086b175ac56c",
+      "symbols": [
+        "AblationStrong3D"
+      ]
+    }
+  ],
+  "generic.py": [
+    {
+      "source_file": "same_supervision_no_cddip.py",
+      "source_sha256": "ca2e939fd80dc59fab9c77bd80a29dfaef1c95a511fc68f6dfefcc83c2500eec",
+      "symbols": [
+        "_groups",
+        "Res3D",
+        "grad_abs",
+        "local_std",
+        "make_features",
+        "GenericSupervisedRefiner3D"
+      ]
+    }
+  ],
+  "refiner.py": [
+    {
+      "source_file": "sgsr_model.py",
+      "source_sha256": "51742c91d2e6e78482bc022b9b43dcf8016e7b3d6024303dc25bf453d182e73d",
+      "symbols": [
+        "_groups",
+        "distance_to_observed",
+        "ResidualBlock3D",
+        "SpatialGapBranch",
+        "TraceSpectralBranch",
+        "SGSRResult",
+        "SpatialGapAwareSpectralRefiner"
+      ]
+    }
+  ],
+  "losses.py": [
+    {
+      "source_file": "losses.py",
+      "source_sha256": "bbd32ff9652e67dd2dd4a52352ff22d0b2583cf35ecb2dccb6a9b6b1620b397e",
+      "symbols": [
+        "_masked_mean",
+        "blind_mse",
+        "normalized_trace_spectral_loss",
+        "_edge_loss",
+        "spatial_gradient_loss",
+        "SGSRLosses",
+        "sgsr_loss"
+      ]
+    }
+  ],
+  "normalization.py": [
+    {
+      "source_file": "guards.py",
+      "source_sha256": "358d7e4b7132e6da704282c9f46623964e3ad0cd329559b3b44684d3a2b7cb9c",
+      "symbols": [
+        "observed_only_p99",
+        "observed_p99_with_zero_identity",
+        "gsdr_observed_p99_with_sparse_positive"
+      ]
+    }
+  ],
+  "inference.py": [
+    {
+      "source_file": "run_pilot.py",
+      "source_sha256": "9da49964733e00052c9fc19760fc220f43c11d5c1bd58540e25859ea22762d1e",
+      "symbols": [
+        "make_model",
+        "hard_dc",
+        "tile_starts",
+        "blend_window",
+        "predict_foundation_norm",
+        "predict_refiner_norm"
+      ]
+    }
+  ],
+  "training_random.py": [
+    {
+      "source_file": "run_pilot.py",
+      "source_sha256": "9da49964733e00052c9fc19760fc220f43c11d5c1bd58540e25859ea22762d1e",
+      "symbols": [
+        "weighted_masked_mse",
+        "forward_stage"
+      ]
+    }
+  ],
+  "training_contiguous.py": [
+    {
+      "source_file": "models_single_hole.py",
+      "source_sha256": "19194f80ba6872c747d0d2c1b9ed4d8e47f144b82d023ca968d26e709e4a7dd0",
+      "symbols": [
+        "weighted_masked_mse",
+        "forward_stage_hole"
+      ]
+    }
+  ],
+  "metrics.py": [
+    {
+      "source_file": "metrics.py",
+      "source_sha256": "2be460fce7935f6550f596dcda026052c32a9ce4a3a8acc2bb142f67232837be",
+      "symbols": [
+        "fixed_range",
+        "_gradient",
+        "valid_center_ssim",
+        "block_metrics",
+        "zero_fill_sanity"
+      ]
+    }
+  ]
+}

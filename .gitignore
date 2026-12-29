@@ -1,0 +1,9 @@
+__pycache__/
+*.py[cod]
+.venv/
+*.npz
+*.npy
+*.pt
+*.pth
+outputs/
+data/
